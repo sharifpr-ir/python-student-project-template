@@ -1,0 +1,7 @@
+{
+  "length_m": 1.0,
+  "diffusivity_m2_s": 1e-4,
+  "end_time_s": 600.0,
+  "time_step_s": 1.0,
+  "grid_points": [11, 21, 41]
+}
