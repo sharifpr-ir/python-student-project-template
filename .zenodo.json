@@ -1,0 +1,20 @@
+{
+  "title": "Python Student Project Template",
+  "description": "<p>Small Python project skeleton for engineering students: transient 1D heat conduction example, comparison with the exact solution, grid-independence check and automatic tests. The guide is in Persian.</p><p>Source: <a href=\"https://github.com/sharifpr-ir/python-student-project-template\">https://github.com/sharifpr-ir/python-student-project-template</a>. Maintained by <a href=\"https://sharifpr.ir/\">Sharif Project</a>.</p>",
+  "creators": [
+    {
+      "name": "Sharif Project"
+    }
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "keywords": [
+    "Python",
+    "engineering education",
+    "verification",
+    "grid independence",
+    "template"
+  ],
+  "language": "fas"
+}
